@@ -1,0 +1,1 @@
+What kind of background are we in?
