@@ -1,3 +1,7 @@
-职业
-
-Learn from DND and other games
+# Mage
+# Alchemist
+# Necromancer
+# Warrior
+# Barbarian
+# Rogue
+# Shooter
